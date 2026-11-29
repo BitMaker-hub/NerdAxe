@@ -3,7 +3,8 @@
 # The Nerdaxe
 NerdAxe is a fork from bitaxe with fullcolor display graphics. NerdAxe is indented to be an upgrade board for these who have a NerdMiner and would like to have more powerful mining features without losing the NerdMiner essence. That's why NerdAxe is currently controlled by the common board used on Nerdminer project called TTGO-TDisplayS3.
 
-Currently exists two variants sepparated in two branches:
+Currently exists three variants sepparated in three branches:
+- **Nerdaxe Gaia**: 2,4Th with a single chip BM1373. [Nerdaxe Gaia](https://github.com/BitMaker-hub/NerdAxe/tree/gaia-2%2C4Ths)
 - **Nerdaxe Gamma**: 1,2Th with a single chip BM1370. [Nerdaxe Gamma](https://github.com/BitMaker-hub/NerdAxe/tree/gamma-1%2C2Ths)
 - **Nerdaxe Ultra**: 0,5Th with a single chip BM1366. [Nerdaxe Ultra](https://github.com/BitMaker-hub/NerdAxe/tree/ultra-500Ghs)
 
