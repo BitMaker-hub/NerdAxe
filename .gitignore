@@ -33,3 +33,35 @@ fp-info-cache
 ~$bitaxeUltra BOM.xlsx
 
 *.zip
+
+# Manufacturing outputs are not published in this repository:
+# Gerbers, drill files, BOM, pick & place and assembly exports.
+Manufacturing Files/
+production/
+*.rar
+*.7z
+*.gbr
+*.gbl
+*.gtl
+*.gbs
+*.gts
+*.gbp
+*.gtp
+*.gbo
+*.gto
+*.gm1
+*.g1
+*.g2
+*.g3
+*.g4
+*.drl
+*.ipc
+*.xlsx
+*.xls
+*bom*.csv
+*BOM*.csv
+*-pos.csv
+*positions*.csv
+*designators*.csv
+*CPL*
+fabrication-toolkit-options.json
