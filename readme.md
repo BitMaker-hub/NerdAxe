@@ -5,6 +5,8 @@
 
 ▶ **[Watch the Nerdaxe Gaia video on YouTube](https://youtu.be/SqAlbMQXuqs)** (in Spanish)
 
+🛒 **[Get an assembled Nerdaxe Gaia at Bitronics](https://bitronics.store/products/nerdaxe-gaia)**
+
 Nerdaxe Gaia is the latest board of the Nerdaxe family: a single chip Bitcoin miner built around the **Bitmain BM1373** ASIC, controlled by the same **LilyGO T-Display-S3** board used in the NerdMiner project.
 
 Nerdaxe is a fork of bitaxe. It could not be possible without the previous work of @skot, @ben & bitaxe devs. [Check bitaxe project](https://bitaxe.org)
@@ -22,7 +24,7 @@ Other variants of the family live in their own branches:
 - On board 5 V rail for the fan and the controller, plus 1,2 V and 0,8 V rails for the ASIC
 - **Microchip EMC2101** controls the 4-pin PWM fan, reads its tachometer and the ASIC temperature diode
 - **LilyGO T-Display-S3** (ESP32-S3, WiFi) plugs into two 1x12 female headers
-- Optional **Ethernet** with the NerdHat add-on board, mounted between the Gaia and the T-Display-S3
+- Optional **Ethernet** with the [NerdHat](https://bitronics.store/products/nerdhat) add-on board, mounted between the Gaia and the T-Display-S3
 - 4-layer PCB, 60,8 x 99,8 mm, 4 corner mounting holes (Ø3,0) and 4 heatsink holes (Ø3,2)
 
 ## What is in this branch
@@ -32,7 +34,7 @@ Other variants of the family live in their own branches:
 - `bitaxe.kicad_sym`, `bitaxe.pretty/` and `3d/`: the project libraries and 3D models
 - `NerdaxeGaia-rev1.2-schematic.pdf`: the schematic in PDF, to read it without KiCad
 
-Manufacturing outputs (Gerbers, drill files, BOM and pick & place files) are not part of this repository. Assembled boards are available at [bitronics.store](https://bitronics.store).
+Manufacturing outputs (Gerbers, drill files, BOM and pick & place files) are not part of this repository. Assembled boards are available at [bitronics.store](https://bitronics.store/products/nerdaxe-gaia).
 
 ## Software & Firmware
 Nerdaxe Gaia runs the Nerd\*axe firmware maintained by @shufps (creator of the NerdQaxe), shared with other boards of the family.
@@ -42,7 +44,7 @@ Flash the latest firmware here:
 - Online flasher: https://flasher.bitronics.store/ (recommended with Google Chrome)
 
 ## Power Supply Requirements
-- 12 V DC power supply, 5 A recommended
+- 12 V DC power supply, 5 A recommended ([Nerdaxe Gaia PSU 12V/5A](https://bitronics.store/products/nerdaxe-gaia-psu-12v-5a))
 
 ## License
 GPL-3.0, see [LICENSE](LICENSE).
