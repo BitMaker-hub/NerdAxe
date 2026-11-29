@@ -1,6 +1,10 @@
 [![](https://dcbadge.vercel.app/api/server/3E8ca2dkcC)](https://discord.gg/3E8ca2dkcC)
 
 # Nerdaxe Gaia
+[![I built the Nerdaxe Gaia, watch the video on YouTube](doc/nerdaxe-gaia-video.jpg)](https://youtu.be/SqAlbMQXuqs)
+
+▶ **[Watch the Nerdaxe Gaia video on YouTube](https://youtu.be/SqAlbMQXuqs)** (in Spanish)
+
 Nerdaxe Gaia is the latest board of the Nerdaxe family: a single chip Bitcoin miner built around the **Bitmain BM1373** ASIC, controlled by the same **LilyGO T-Display-S3** board used in the NerdMiner project.
 
 Nerdaxe is a fork of bitaxe. It could not be possible without the previous work of @skot, @ben & bitaxe devs. [Check bitaxe project](https://bitaxe.org)
