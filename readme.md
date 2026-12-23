@@ -8,7 +8,7 @@ Currently exists three variants sepparated in three branches:
 - **Nerdaxe Gamma**: 1,2Th with a single chip BM1370. [Nerdaxe Gamma](https://github.com/BitMaker-hub/NerdAxe/tree/gamma-1%2C2Ths)
 - **Nerdaxe Ultra**: 0,5Th with a single chip BM1366. [Nerdaxe Ultra](https://github.com/BitMaker-hub/NerdAxe/tree/ultra-500Ghs)
 
-The following fork could not be possible without the previous work of @skot, @ben & bitaxe devs. [Check bitaxe project](https://bitaxe.org)
+The following fork could not be possible without the previous work of @skot, @benjamin-wilson & bitaxe devs. [Check bitaxe project](https://bitaxe.org)
 
 Upgrade your NerdMiner experience throught this addon board and start playing with ASICs
 
@@ -61,3 +61,7 @@ Flash the latest Nerdaxe firmware here:
 - 5VDC Power supply 5A minimum. Should be capable of over 25W
 
 
+## License
+GPL-3.0, see [LICENSE](LICENSE).
+
+Parts of this design derive from Bitaxe by Skot, originally released under the MIT License: see [LICENSE-MIT](LICENSE-MIT).
