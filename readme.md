@@ -65,3 +65,7 @@ To program the onboard ESP32 the old way, you need the following tools;
 - This is best done with VSCode and the Espressif plugin
 
 
+## License
+GPL-3.0, see [LICENSE](LICENSE).
+
+Parts of this design derive from Bitaxe by Skot, originally released under the MIT License: see [LICENSE-MIT](LICENSE-MIT).
