@@ -9,7 +9,13 @@
 
 Nerdaxe Gaia is the latest board of the Nerdaxe family: a single chip Bitcoin miner built around the **Bitmain BM1373** ASIC, controlled by the same **LilyGO T-Display-S3** board used in the NerdMiner project.
 
-Nerdaxe is a fork of bitaxe. It could not be possible without the previous work of @skot, @benjamin-wilson & bitaxe devs. [Check bitaxe project](https://bitaxe.org)
+## About this project
+
+Nerdaxe is designed and developed by **BitMaker** at **[Bitronics](https://bitronics.store)**, which funds the project. The schematic, the PCB layout, the prototypes, the testing and the production of every Nerdaxe board are BitMaker's work, done inside Bitronics, and the designs are published here for the community.
+
+Nerdaxe was born to bring together the spirit of the [NerdMiner](https://github.com/BitMaker-hub/NerdMiner_v2), also created by BitMaker, and the open source ASIC mining of Bitaxe. Since the first board, the Nerdaxe Ultra (BM1366), the project has kept evolving and every new board has added new features: the Nerdaxe Gamma (BM1370), the Nerdaxe Gaia (BM1373) and the Nerdaxe Gaia Pro.
+
+Nerdaxe started as a fork of Bitaxe and would not exist without the previous work of @skot, @benjamin-wilson and the Bitaxe developers. [Check the Bitaxe project](https://bitaxe.org)
 
 Other variants of the family live in their own branches:
 - **Nerdaxe Gamma**: 1,2 TH/s with a single BM1370. [Nerdaxe Gamma](https://github.com/BitMaker-hub/NerdAxe/tree/gamma-1%2C2Ths)
